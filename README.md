@@ -96,13 +96,6 @@ The notebook uses a trained model saved in `outputs/models/`. You can retrain mo
 
 ---
 
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! 
-Feel free to check [issues page](https://github.com/ledinhtan/steel-industry-energy-consumption/issues).
-
----
-
 ## 👨‍💻 Author
 
 Tan LE DINH
